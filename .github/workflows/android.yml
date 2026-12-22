@@ -43,4 +43,5 @@ jobs:
           body: Automated debug APK built from the latest commit on main.
           prerelease: true
           make_latest: false
+          overwrite_files: true
           files: app/build/outputs/apk/debug/app-debug.apk
