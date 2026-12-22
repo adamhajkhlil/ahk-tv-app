@@ -109,7 +109,7 @@ class MainActivity : Activity() {
             setHintTextColor(muted)
             setTextColor(white)
             textSize = 13f
-            singleLine = true
+            isSingleLine = true
             background = rounded(panel, 18)
             setPadding(dp(12), 0, dp(12), 0)
             addTextChangedListener(object : android.text.TextWatcher {
